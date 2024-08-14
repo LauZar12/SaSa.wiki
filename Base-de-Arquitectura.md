@@ -1,17 +1,18 @@
 # 1. Alcance.
-Objetivo del Sistema:
+### Objetivo del Sistema:
 El sistema tiene como objetivo reducir el desperdicio de alimentos mediante la creación de una plataforma web que conecta a supermercados y restaurantes con consumidores, agricultores y organizaciones benéficas. El sistema permitirá la venta de cajas sorpresa, la oferta de descuentos en productos próximos a caducar, la venta de residuos orgánicos al sector agropecuario y la facilitación de donaciones a entidades sin fines de lucro.
 
-Producto Mínimo Viable (PMV):
+### Producto Mínimo Viable (PMV):
 El PMV incluirá las siguientes funcionalidades:
 
-Registro y autenticación de usuarios (consumidores y administradores de establecimientos).
-Gestión de productos por parte de los establecimientos.
-Funcionalidad de compra de cajas sorpresa.
-Sistema de descuentos en productos próximos a caducar.
-Plataforma para la venta al por mayor al sector agro.
-Módulo para facilitar donaciones a organizaciones benéficas.
-Panel de control para administradores.
+-Registro y autenticación de usuarios (consumidores y administradores de establecimientos).
+- Gestión de productos por parte de los establecimientos.
+- Funcionalidad de compra de cajas sorpresa.
+- Sistema de descuentos en productos próximos a caducar.
+- Plataforma para la venta al por mayor al sector agro.
+- Módulo para facilitar donaciones a organizaciones benéficas.
+- Panel de control para administradores.
+
 El sistema cubrirá las necesidades básicas de gestión de alimentos próximos a caducar y facilitará transacciones entre los establecimientos y los consumidores/agricultores/entidades benéficas. No incluirá inicialmente características avanzadas como integración con sistemas de inventario o análisis detallado de datos.
 
 # 2. Descripción de Componentes.
@@ -23,31 +24,27 @@ El sistema cubrirá las necesidades básicas de gestión de alimentos próximos 
 ### 2.1.4 Modelo C4:
 # 3. Dimensión del sistema.
 
-Tiempos Esperados en el Sistema:
+### Tiempos Esperados en el Sistema:
 
-Tiempo de Respuesta: Se espera que el sistema tenga un tiempo de respuesta promedio de menos de 2 segundos por petición.
-Disponibilidad: El sistema será diseñado para tener una disponibilidad del 99.5% anual.
-Usuarios y Escenarios:
+- Tiempo de Respuesta: Se espera que el sistema tenga un tiempo de respuesta promedio de menos de 2 segundos por petición.
+- Disponibilidad: El sistema será diseñado para tener una disponibilidad del 97.5% anual.
 
-Escenario Principal: La plataforma será utilizada por administradores de establecimientos y consumidores que buscan aprovechar ofertas o donar alimentos.
-Pico de Usuarios: Se espera que el pico de usuarios simultáneos sea de 100 usuarios en el primer año.
-Peticiones Concurrentes: El sistema será diseñado para manejar hasta 500 peticiones concurrentes sin degradación de rendimiento.
+### Usuarios y Escenarios:
+
+- Escenario Principal: La plataforma será utilizada por administradores de establecimientos y consumidores que buscan aprovechar ofertas o donar alimentos.
+- Pico de Usuarios: Se espera que el pico de usuarios simultáneos sea de 100 usuarios en el primer año.
+- Peticiones Concurrentes: El sistema será diseñado para manejar hasta 500 peticiones concurrentes sin degradación de rendimiento.
 
 
-Tiempos Esperados en desarrollo:
+### Cantidad de Usuarios:
 
-Desarrollo Inicial: 6 meses para la implementación del Producto Mínimo Viable.
-Pruebas y Ajustes: 2 meses adicionales para pruebas de funcionalidad, integración, y usabilidad.
-Lanzamiento Beta: 1 mes para pruebas en un entorno real con un grupo reducido de usuarios.
-Lanzamiento Final: Después de 1 mes de ajustes post-beta, se lanzará la versión final.
-Cantidad de Usuarios:
+- Usuarios Activos Iniciales: Se espera que el sistema tenga entre 100 a 300 usuarios activos en el primer año (incluyendo tanto consumidores como administradores de establecimientos).
+- Crecimiento Proyectado: Se espera un crecimiento anual del 50% en la base de usuarios.
 
-Usuarios Activos Iniciales: Se espera que el sistema tenga entre 500 a 1000 usuarios activos en el primer año (incluyendo tanto consumidores como administradores de establecimientos).
-Crecimiento Proyectado: Se espera un crecimiento anual del 50% en la base de usuarios, alcanzando entre 2000 a 3000 usuarios en tres años.
-Peticiones a Recibir:
+### Peticiones a Recibir:
 
-Peticiones Diarias: Se estima que el sistema manejará entre 500 a 1000 peticiones diarias en el primer año, con un crecimiento proporcional al aumento de usuarios.
-Escalabilidad: El sistema será diseñado para escalar de manera que pueda manejar hasta 10,000 peticiones diarias sin comprometer el rendimiento.
+- Peticiones Diarias: Se estima que el sistema manejará entre 80 a 200 peticiones diarias en el primer año, con un crecimiento proporcional al aumento de usuarios.
+- Escalabilidad: El sistema será diseñado para escalar de manera que pueda manejar hasta 2,000 peticiones diarias sin comprometer el rendimiento.
 
 # 4. Requisitos no funcionales.
 # 5. Diagrama de clases.
@@ -59,62 +56,63 @@ Escalabilidad: El sistema será diseñado para escalar de manera que pueda manej
 # 1. Equipo de trabajo.
 # 2. Alcance de pruebas.
 
-Historias de Usuario (Backlog):
+### Historias de Usuario (Backlog):
 
-Serán probadas: Todas las historias de usuario críticas para el PMV, incluyendo registro de usuarios, gestión de productos, compra de cajas sorpresa, descuentos en productos, ventas al sector agro, y donaciones.
-No serán probadas: Características futuras o avanzadas que no forman parte del PMV, como análisis de datos o integración con sistemas de inventario.
+- Serán probadas: Todas las historias de usuario críticas para el PMV, incluyendo registro de usuarios, gestión de productos, compra de cajas sorpresa, descuentos en productos, ventas al sector agro, y donaciones.
+- No serán probadas: Características futuras o avanzadas que no forman parte del PMV, como análisis de datos o integración con sistemas de inventario.
 Entornos de Prueba: Se realizarán pruebas en entornos de desarrollo, preproducción, y producción simulada.
-Tipo de Pruebas: Pruebas unitarias, pruebas de integración, pruebas de rendimiento, y pruebas de usabilidad.
+- Tipo de Pruebas: Pruebas unitarias, pruebas de integración, pruebas de rendimiento, y pruebas de usabilidad.
 
 
 # 3. Estrategia.
 
 Ciclo de Vida de Pruebas:
 
-Planeación:
-Definición del plan de pruebas.
-Identificación de los casos de prueba.
-Estimación del esfuerzo y tiempo necesario para cada fase.
-Diseño:
-Diseño de casos de prueba detallados.
-Preparación de datos de prueba.
-Configuración del entorno de pruebas.
-Ejecución:
-Ejecución de pruebas unitarias y de integración durante el desarrollo.
-Ejecución de pruebas de rendimiento en el entorno de preproducción.
-Ejecución de pruebas de usabilidad con usuarios reales.
-Reporte de Resultados:
-Documentación de los resultados de las pruebas.
-Identificación y reporte de defectos.
-Realización de ajustes y regresión de pruebas según sea necesario.
+### 1. Planeación:
+- Definición del plan de pruebas.
+- Identificación de los casos de prueba.
+- Estimación del esfuerzo y tiempo necesario para cada fase.
+### 2. Diseño:
+- Diseño de casos de prueba detallados.
+- Preparación de datos de prueba.
+- Configuración del entorno de pruebas.
+### 3. Ejecución:
+- Ejecución de pruebas unitarias y de integración durante el desarrollo.
+- Ejecución de pruebas de rendimiento en el entorno de preproducción.
+- Ejecución de pruebas de usabilidad con usuarios reales.
+### 4. Reporte de Resultados:
+- Documentación de los resultados de las pruebas.
+- Identificación y reporte de defectos.
+- Realización de ajustes y regresión de pruebas según sea necesario.
 
 
 # 4. Recursos y costos.
 
-Recursos Necesarios:
+### Recursos Necesarios:
 
-Software: Herramientas de desarrollo (IDE, gestores de versiones), herramientas de pruebas (Selenium, JMeter), servidores para desarrollo, preproducción y producción.
-Hardware: Servidores para entornos de pruebas, dispositivos para pruebas móviles.
-Personas:
-Desarrolladores: 3 desarrolladores a tiempo completo ($50 por hora).
-Testers: 2 testers a tiempo parcial ($35 por hora).
-Analista de pruebas: 1 analista ($45 por hora).
+- Software: Herramientas de desarrollo (), herramientas de pruebas (Selenium, JMeter), servidores para desarrollo, preproducción y producción.
+- Hardware: Servidores para entornos de pruebas (), dispositivos para pruebas móviles.
+- Personas:
+  - Desarrolladores: 3 desarrolladores a tiempo completo (?? por hora).
+  - Testers: 2 testers a tiempo parcial (??? por hora).
+  - Analista de pruebas: 1 analista (??? por hora).
 
-Costos Estimados:
+### Costos Estimados:
 
-Desarrollo y pruebas: Aproximadamente $200,000 para el ciclo completo del PMV (8 meses).
-Infraestructura: $10,000 anuales para servidores y herramientas de software.
-Otros Costos: $5,000 para pruebas de usabilidad y beta testing.
+- Desarrollo y pruebas: Aproximadamente ??? para el ciclo completo del PMV.
+- Infraestructura: ??? anuales para servidores y herramientas de software.
+- Otros Costos: ??? para pruebas de usabilidad y beta testing.
 
 
 # 5. Tipos de pruebas y técnicas.
 
-Tipos de Pruebas:
+### Tipos de Pruebas:
 
-Caja Negra: Se utilizará para probar la funcionalidad del sistema sin conocimiento de la implementación interna. Esto incluye pruebas de integración, pruebas de sistema y pruebas de aceptación.
-Caja Blanca: Pruebas unitarias realizadas por los desarrolladores para validar la lógica interna del código.
-Caja Gris: Utilizada en pruebas de seguridad y rendimiento donde se requiere un conocimiento parcial del sistema interno.
-Técnicas:
+- Caja Negra: Se utilizará para probar la funcionalidad del sistema sin conocimiento de la implementación interna. Esto incluye pruebas de integración, pruebas de sistema y pruebas de aceptación.
+- Caja Blanca: Pruebas unitarias realizadas por los desarrolladores para validar la lógica interna del código.
+- Caja Gris: Utilizada en pruebas de seguridad y rendimiento donde se requiere un conocimiento parcial del sistema interno.
 
-Pruebas Automatizadas: Para pruebas unitarias y de regresión.
-Pruebas Manuales: Para pruebas de usabilidad y aceptación
+###Técnicas:
+
+- Pruebas Automatizadas: Para pruebas unitarias y de regresión.
+- Pruebas Manuales: Para pruebas de usabilidad y aceptación
