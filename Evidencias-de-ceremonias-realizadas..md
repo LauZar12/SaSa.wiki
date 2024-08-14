@@ -1,10 +1,10 @@
 | # de ceremonia | Fecha | Medio de comunicación/Modalidad | Conflictos | Temas | Participantes |
 | ------ | ------------- | ------------- |------------| ----- | ------------- |
 | 1 | /// | aaa  | bbb | ccc | ddd | eee |
-| 2 | 09/08/2024 | Presencial | bbb | Definición del proyecto y sus partes principales por medio de un brainstorm, definición de las funcionalidades del sistema con el cliente, definición de lo esperado con el software con el cliente. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |  |
+| 2 | 09/08/2024 | Presencial | bbb | Definición del proyecto y sus partes principales por medio de un brainstorm, definición de las funcionalidades del sistema con el cliente, definición de lo esperado con el software con el cliente y defininción del tipo de base de datos. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |  |
 | 3 | 12/08/2024 | Virtual: Meet.  | confl | ccc | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
-| 4 | /// | aaa  | bbb | ccc | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
-| 5 | /// | aaa  | bbb | ccc | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
+| 4 | 13/08/2024 | Virtual: Meet.  | bbb | Ceremonia para mostrar los avances en las historias de usuario, los diagramas, las definiciones del proyecto y todo lo relacionado con el mismo al cliente. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
+| 5 | 13/08/2024 | Virtual: Teams. | bbb | Reunión con el cliente para la definición del estilo arquitectónico, revisión de los lenguajes y frameworks a utilizar. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
 
 ## Evidencias:
 
@@ -13,6 +13,12 @@
 
 
 ### Reunión #4:
+![2222](https://github.com/user-attachments/assets/693c9cf3-4529-4308-aee0-652f5a97e790)
 
 
+![3333](https://github.com/user-attachments/assets/7323fcf5-c8d4-44e1-a326-b14bcc0fb298)
+
+
+### Reunión #5:
+![4444](https://github.com/user-attachments/assets/727dc93f-8eef-4ded-b2ee-83524bb22cc0)
 
