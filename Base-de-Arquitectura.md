@@ -54,6 +54,16 @@ El sistema cubrirá las necesidades básicas de gestión de alimentos próximos 
 
 ***
 # 1. Equipo de trabajo.
+
+| Persona  | Contacto | Rol | Skills |
+| ------------- | ------------- |------- | ----------- |
+| Laura Danniela Zárate Guerrero  | ldzarateg@eafit.edu.co  | Arquitecta/Tester | asdas |
+| Valentina Morales Villada  | vmoralesv@eafit.edu.co  | Programadora/Tester | asdasd   |
+| Sebastian Salazar Osorio  | ssalazaro1@eafit.edu.co  | Scrum Master/UI-UX | asdasdasa |
+| Felipe Uribe Correa | furibec1@eafit.edu.co  | UI-UX/Diseñador de Producto | sdasdas  |
+| Cristian Cárdenas Mogollón | cccardenam@eafit.edu.co  | Programador/Analista| asdasd  |
+
+
 # 2. Alcance de pruebas.
 
 ### Historias de Usuario (Backlog):
