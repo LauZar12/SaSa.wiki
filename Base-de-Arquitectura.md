@@ -5,7 +5,7 @@ El sistema tiene como objetivo reducir el desperdicio de alimentos mediante la c
 ### Producto Mínimo Viable (PMV):
 El PMV incluirá las siguientes funcionalidades:
 
--Registro y autenticación de usuarios (consumidores y administradores de establecimientos).
+- Registro y autenticación de usuarios (consumidores y administradores de establecimientos).
 - Gestión de productos por parte de los establecimientos.
 - Funcionalidad de compra de cajas sorpresa.
 - Sistema de descuentos en productos próximos a caducar.
