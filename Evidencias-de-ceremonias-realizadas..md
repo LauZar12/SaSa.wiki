@@ -10,6 +10,9 @@
 
 ## Evidencias:
 
+### Reunion #1: Fue presencial con el cliente.
+
+
 ### Reunión #2:
 ![1111](https://github.com/user-attachments/assets/0320e0df-4371-4e04-b87f-df1a4cc1da61)
 
