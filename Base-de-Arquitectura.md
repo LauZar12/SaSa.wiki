@@ -57,6 +57,52 @@ Tipo de Pruebas: Pruebas unitarias, pruebas de integración, pruebas de rendimie
 
 # 3. Estrategia.
 
+Ciclo de Vida de Pruebas:
+
+Planeación:
+Definición del plan de pruebas.
+Identificación de los casos de prueba.
+Estimación del esfuerzo y tiempo necesario para cada fase.
+Diseño:
+Diseño de casos de prueba detallados.
+Preparación de datos de prueba.
+Configuración del entorno de pruebas.
+Ejecución:
+Ejecución de pruebas unitarias y de integración durante el desarrollo.
+Ejecución de pruebas de rendimiento en el entorno de preproducción.
+Ejecución de pruebas de usabilidad con usuarios reales.
+Reporte de Resultados:
+Documentación de los resultados de las pruebas.
+Identificación y reporte de defectos.
+Realización de ajustes y regresión de pruebas según sea necesario.
+
 
 # 4. Recursos y costos.
+
+Recursos Necesarios:
+
+Software: Herramientas de desarrollo (IDE, gestores de versiones), herramientas de pruebas (Selenium, JMeter), servidores para desarrollo, preproducción y producción.
+Hardware: Servidores para entornos de pruebas, dispositivos para pruebas móviles.
+Personas:
+Desarrolladores: 3 desarrolladores a tiempo completo ($50 por hora).
+Testers: 2 testers a tiempo parcial ($35 por hora).
+Analista de pruebas: 1 analista ($45 por hora).
+
+Costos Estimados:
+
+Desarrollo y pruebas: Aproximadamente $200,000 para el ciclo completo del PMV (8 meses).
+Infraestructura: $10,000 anuales para servidores y herramientas de software.
+Otros Costos: $5,000 para pruebas de usabilidad y beta testing.
+
+
 # 5. Tipos de pruebas y técnicas.
+
+Tipos de Pruebas:
+
+Caja Negra: Se utilizará para probar la funcionalidad del sistema sin conocimiento de la implementación interna. Esto incluye pruebas de integración, pruebas de sistema y pruebas de aceptación.
+Caja Blanca: Pruebas unitarias realizadas por los desarrolladores para validar la lógica interna del código.
+Caja Gris: Utilizada en pruebas de seguridad y rendimiento donde se requiere un conocimiento parcial del sistema interno.
+Técnicas:
+
+Pruebas Automatizadas: Para pruebas unitarias y de regresión.
+Pruebas Manuales: Para pruebas de usabilidad y aceptación
