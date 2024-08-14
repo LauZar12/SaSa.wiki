@@ -1,5 +1,5 @@
 # 1. Alcance.
-### Objetivo del Proyecto:
+### Objetivo del proyecto:
 El software tiene como objetivo reducir el desperdicio de alimentos mediante la creación de una plataforma web que conecta a supermercados y restaurantes con consumidores, agricultores y organizaciones benéficas. El sistema permitirá la venta de cajas sorpresa, la oferta de descuentos en productos próximos a caducar, la venta de residuos orgánicos al sector agropecuario y la facilitación de donaciones a entidades sin fines de lucro.
 
 ### Producto Mínimo Viable (PMV):
