@@ -1,1 +1,1 @@
-Welcome to the SaSa wiki! Navigate using the sidebar ➡️.
+Welcome to the SaSa wiki! Navigate using the sidebar. ➡️
