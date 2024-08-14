@@ -12,6 +12,8 @@
 # 5. Diagrama de clases.
 # 6. Diagrama de componenetes del sistema.
 
+![Diagrama en blanco](https://github.com/user-attachments/assets/bdcb6f7b-a5e6-4400-8a7c-f0077b18af89)
+
 ***
 # 1. Equipo de trabajo.
 # 2. Alcance.
