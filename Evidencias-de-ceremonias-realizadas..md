@@ -1,6 +1,6 @@
 | # de ceremonia | Fecha | Medio de comunicación/Modalidad | Conflictos | Temas | Participantes |
 | ------ | ------------- | ------------- |------------| ----- | ------------- |
-| 1 | 11/08/2024 | aaa  | bbb | ccc | ddd | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |
+| 1 | 11/08/2024 | aaa  | bbb | ccc |  Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |
 | 2 | 09/08/2024 | Presencial | bbb | Definición del proyecto y sus partes principales por medio de un brainstorm, definición de las funcionalidades del sistema con el cliente, definición de lo esperado con el software con el cliente y defininción del tipo de base de datos. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |
 | 3 | 12/08/2024 | Virtual: Meet.  | confl | ccc | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
 | 4 | 13/08/2024 | Virtual: Meet.  | bbb | Ceremonia para mostrar los avances en las historias de usuario, los diagramas, las definiciones del proyecto y todo lo relacionado con el mismo al cliente. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
