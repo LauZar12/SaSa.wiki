@@ -13,7 +13,7 @@ El PMV incluirá las siguientes funcionalidades:
 - Módulo para facilitar donaciones a organizaciones benéficas.
 - Panel de control para administradores.
 
-El sistema cubrirá las necesidades básicas de gestión de alimentos próximos a caducar y facilitará transacciones entre los establecimientos y los consumidores/agricultores/entidades benéficas. No incluirá inicialmente características avanzadas como integración con sistemas de inventario o análisis detallado de datos.
+El software cubrirá las necesidades básicas de gestión de alimentos próximos a caducar y facilitará transacciones entre los establecimientos y los consumidores/agricultores/entidades benéficas. No incluirá inicialmente características avanzadas como integración con sistemas de inventario o análisis detallado de datos.
 
 # 2. Descripción de Componentes.
 
