@@ -7,3 +7,14 @@
 ### 2.1.2 Vista lógica - Diagrama de clases de diseño:
 ### 2.1.3 Vista lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia):
 ### 2.1.4 Modelo C4:
+# 3. Dimensión del sistema.
+# 4. Requisitos no funcionales.
+# 5. Diagrama de clases.
+# 6. Diagrama de componenetes del sistema.
+
+***
+# 1. Equipo de trabajo.
+# 2. Alcance.
+# 3. Estrategia.
+# 4. Recursos y costos.
+# 5. Tipos de pruebas y técnicas.
