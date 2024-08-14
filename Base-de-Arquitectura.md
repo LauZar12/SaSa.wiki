@@ -1,6 +1,6 @@
 # 1. Alcance.
 ### Objetivo del proyecto:
-El software tiene como objetivo reducir el desperdicio de alimentos mediante la creación de una plataforma web que conecta a supermercados y restaurantes con consumidores, agricultores y organizaciones benéficas. El sistema permitirá la venta de cajas sorpresa, la oferta de descuentos en productos próximos a caducar, la venta de residuos orgánicos al sector agropecuario y la facilitación de donaciones a entidades sin fines de lucro.
+El proyecto tiene como objetivo reducir el desperdicio de alimentos por medio de la tecnología creando una plataforma web que conecte supermercados y restaurantes con consumidores, agricultores y organizaciones sin ánimo de lucro. La solución propuesta permite la venta de cajas sorpresa, oferta de descuentos en productos cercanos a caducar, venta de residuos orgánicos en el sector agropecuario y la facilitación de donaciones a entidades no lucrativas.
 
 ### Producto Mínimo Viable (PMV):
 El PMV incluirá las siguientes funcionalidades:
@@ -12,8 +12,10 @@ El PMV incluirá las siguientes funcionalidades:
 - Plataforma para la venta al por mayor al sector agro.
 - Módulo para facilitar donaciones a organizaciones benéficas.
 - Panel de control para administradores.
+- Visualización de mapa mostrando establecimientos cercanos.
+- Soporte de reservas o inconvenientes con establecimientos.
 
-El software cubrirá las necesidades básicas de gestión de alimentos próximos a caducar y facilitará transacciones entre los establecimientos y los consumidores/agricultores/entidades benéficas. No incluirá inicialmente características avanzadas como integración con sistemas de inventario o análisis detallado de datos.
+El software cubrirá las necesidades básicas de gestión de alimentos cercanos a su fecha de caducidad y facilitarán la interacción entre los establecimientos y los consumidores, agricultores y organizaciones benéficas. La solución inicialmente no incluirá características avanzadas como integración con sistema de inventario o análisis detallado de datos.
 
 # 2. Descripción de Componentes.
 
@@ -75,10 +77,9 @@ El software cubrirá las necesidades básicas de gestión de alimentos próximos
 ### Historias de Usuario (Backlog):
 
 - Serán probadas: Todas las historias de usuario críticas para el PMV, incluyendo registro de usuarios, gestión de productos, compra de cajas sorpresa, descuentos en productos, ventas al sector agro, y donaciones.
-- No serán probadas: Características futuras o avanzadas que no forman parte del PMV, como análisis de datos o integración con sistemas de inventario.
+- No serán probadas: Características futuras o avanzadas que no van a ser parte del PMV tales como análisis de datos o la integración con un sistemas de inventario.
 - Entornos de Prueba: Se realizarán pruebas en entornos de desarrollo, preproducción, y producción simulada.
 - Tipo de Pruebas: Pruebas unitarias, pruebas de integración, pruebas de rendimiento, y pruebas de usabilidad.
-
 
 # 3. Estrategia.
 
@@ -87,7 +88,7 @@ El software cubrirá las necesidades básicas de gestión de alimentos próximos
 ### 1. Planeación:
 - Definición del plan de pruebas.
 - Identificación de los casos de prueba.
-- Estimación del esfuerzo y tiempo necesario para cada fase.
+- Estimación del tiempo y esfuerzo necesario para cada fase.
 ### 2. Diseño:
 - Diseño de casos de prueba detallados.
 - Preparación de datos de prueba.
@@ -106,18 +107,18 @@ El software cubrirá las necesidades básicas de gestión de alimentos próximos
 
 ### Recursos Necesarios:
 
-- Software: Herramientas de desarrollo (), herramientas de pruebas (Selenium, JMeter), servidores para desarrollo, preproducción y producción.
-- Hardware: Servidores para entornos de pruebas (), dispositivos para pruebas móviles.
+- Software: Herramientas de desarrollo (React, Express.js), herramientas de pruebas (Selenium, JMeter), servidores para desarrollo, preproducción y producción.
+- Hardware: Servidores para entornos de pruebas (AWS, GCP), dispositivos para pruebas móviles.
 - Personas:
-  - Desarrolladores: 3 desarrolladores a tiempo completo (?? por hora).
-  - Testers: 2 testers a tiempo parcial (??? por hora).
-  - Analista de pruebas: 1 analista (??? por hora).
+  - Desarrolladores: 3 desarrolladores a tiempo completo (19.231 COP/h por cada desarrollador).
+  - Testers: 2 testers a tiempo (15.374 COP/h por cada tester).
+  - Analista de pruebas: 1 analista (13.736 COP/h por cada Analista de pruebas).
 
 ### Costos Estimados:
 
-- Desarrollo y pruebas: Aproximadamente ??? para el ciclo completo del PMV.
-- Infraestructura: ??? anuales para servidores y herramientas de software.
-- Otros Costos: ??? para pruebas de usabilidad y beta testing.
+- Desarrollo y pruebas: Aproximadamente 150,000,000 COP para el ciclo completo del PMV.
+- Infraestructura: 1,300,000 COP anuales para servidores y herramientas de software.
+- Otros Costos: 4,000,000 COP para pruebas de usabilidad y beta testing.
 
 
 # 5. Tipos de pruebas y técnicas.
