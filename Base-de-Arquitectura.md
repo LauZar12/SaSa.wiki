@@ -60,13 +60,13 @@ El sistema cubrirá las necesidades básicas de gestión de alimentos próximos 
 
 - Serán probadas: Todas las historias de usuario críticas para el PMV, incluyendo registro de usuarios, gestión de productos, compra de cajas sorpresa, descuentos en productos, ventas al sector agro, y donaciones.
 - No serán probadas: Características futuras o avanzadas que no forman parte del PMV, como análisis de datos o integración con sistemas de inventario.
-Entornos de Prueba: Se realizarán pruebas en entornos de desarrollo, preproducción, y producción simulada.
+- Entornos de Prueba: Se realizarán pruebas en entornos de desarrollo, preproducción, y producción simulada.
 - Tipo de Pruebas: Pruebas unitarias, pruebas de integración, pruebas de rendimiento, y pruebas de usabilidad.
 
 
 # 3. Estrategia.
 
-Ciclo de Vida de Pruebas:
+## Ciclo de Vida de Pruebas:
 
 ### 1. Planeación:
 - Definición del plan de pruebas.
@@ -112,7 +112,7 @@ Ciclo de Vida de Pruebas:
 - Caja Blanca: Pruebas unitarias realizadas por los desarrolladores para validar la lógica interna del código.
 - Caja Gris: Utilizada en pruebas de seguridad y rendimiento donde se requiere un conocimiento parcial del sistema interno.
 
-###Técnicas:
+### Técnicas:
 
 - Pruebas Automatizadas: Para pruebas unitarias y de regresión.
 - Pruebas Manuales: Para pruebas de usabilidad y aceptación
