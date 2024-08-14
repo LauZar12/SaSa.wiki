@@ -30,6 +30,12 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 ### 2.1.2 Vista lógica - Diagrama de clases de diseño:
 ### 2.1.3 Vista lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia):
 ### 2.1.4 Modelo C4:
+- Diagrama de contexto:
+- Diagrama de contenedores:
+- Diagrama de componentes:
+- Diagrama de código:
+
+
 # 3. Dimensión del sistema.
 
 ### Tiempos Esperados en el Sistema:
