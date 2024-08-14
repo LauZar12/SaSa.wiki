@@ -6,7 +6,7 @@
 | 2 | 11/08/2024 | Virtual: Teams. | conflictos | División de la documentación entre los integrantes, definición de roles y trabajo por hacer de parte de cada uno. |  Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |
 | 3 | 12/08/2024 | Virtual: Meet.  | conflictos | Reunión con el cliente para mostrar el flujo esperado de la aplicación, los avances hasta el momento en temas de documentación y para definir cosas por medio de preguntas. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
 | 4 | 13/08/2024 | Virtual: Meet.  | conflictos | Ceremonia para mostrar los avances en las historias de usuario, los diagramas, las definiciones del proyecto y todo lo relacionado con el mismo al cliente. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
-| 5 | 13/08/2024 | Virtual: Teams. | bbb | Reunión con el cliente para la definición del estilo arquitectónico, revisión de los lenguajes y frameworks a utilizar. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
+| 5 | 13/08/2024 | Virtual: Teams. | conflictos | Reunión con el cliente para la definición del estilo arquitectónico, revisión de los lenguajes y frameworks a utilizar. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
 
 ## Evidencias:
 
