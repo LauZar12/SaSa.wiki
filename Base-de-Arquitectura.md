@@ -22,7 +22,19 @@ El sistema cubrirá las necesidades básicas de gestión de alimentos próximos 
 ### 2.1.3 Vista lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia):
 ### 2.1.4 Modelo C4:
 # 3. Dimensión del sistema.
-Tiempos Esperados:
+
+Tiempos Esperados en el Sistema:
+
+Tiempo de Respuesta: Se espera que el sistema tenga un tiempo de respuesta promedio de menos de 2 segundos por petición.
+Disponibilidad: El sistema será diseñado para tener una disponibilidad del 99.5% anual.
+Usuarios y Escenarios:
+
+Escenario Principal: La plataforma será utilizada por administradores de establecimientos y consumidores que buscan aprovechar ofertas o donar alimentos.
+Pico de Usuarios: Se espera que el pico de usuarios simultáneos sea de 100 usuarios en el primer año.
+Peticiones Concurrentes: El sistema será diseñado para manejar hasta 500 peticiones concurrentes sin degradación de rendimiento.
+
+
+Tiempos Esperados en desarrollo:
 
 Desarrollo Inicial: 6 meses para la implementación del Producto Mínimo Viable.
 Pruebas y Ajustes: 2 meses adicionales para pruebas de funcionalidad, integración, y usabilidad.
