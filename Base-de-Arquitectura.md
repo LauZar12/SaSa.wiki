@@ -26,9 +26,6 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 ![image](https://github.com/user-attachments/assets/b0283f3d-3a67-4034-8c30-09acf13791d8)
 ![image](https://github.com/user-attachments/assets/a315b2dd-a45e-4027-ac0e-e72dedee8aee)
 
-
-### 2.1.2 Vista lógica - Diagrama de clases de diseño:
-### 2.1.3 Vista lógica - Diagrama Entidad-Relación (Modelo de datos o de persistencia):
 ### 2.1.4 Modelo C4:
 - Diagrama de contexto:
 - Diagrama de contenedores:
