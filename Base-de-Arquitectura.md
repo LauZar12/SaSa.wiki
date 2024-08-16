@@ -58,8 +58,7 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 - Escalabilidad: El sistema será diseñado para escalar de manera que pueda manejar hasta 2,000 peticiones diarias sin comprometer el rendimiento.
 
 # 4. Requisitos no funcionales.
-# 5. Diagrama de clases.
-# 6. Diagrama de componentes del sistema.
+# 5. Diagrama de componentes del sistema.
 
 ![Diagrama en blanco](https://github.com/user-attachments/assets/bdcb6f7b-a5e6-4400-8a7c-f0077b18af89)
 
