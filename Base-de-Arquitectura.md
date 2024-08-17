@@ -70,7 +70,7 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 | Laura Danniela Zárate Guerrero  | ldzarateg@eafit.edu.co  | Arquitecta/Tester | asdas |
 | Valentina Morales Villada  | vmoralesv@eafit.edu.co  | Programadora/Tester | asdasd   |
 | Sebastian Salazar Osorio  | ssalazaro1@eafit.edu.co  | Scrum Master/UI-UX | asdasdasa |
-| Felipe Uribe Correa | furibec1@eafit.edu.co  | UI-UX/Diseñador de Producto |Wireframes y prototipos,Diseño de interacción, Comunicación y Investigación de Usuarios y mercado.|
+| Felipe Uribe Correa | furibec1@eafit.edu.co  | UI-UX/Diseñador de Producto |Wireframes y prototipos, Diseño de interacción, Comunicación, Investigación de Usuarios y mercado.|
 | Cristian Cárdenas Mogollón | cccardenam@eafit.edu.co  | Programador/Analista| asdasd  |
 
 
