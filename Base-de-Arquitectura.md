@@ -107,7 +107,10 @@ La app debe cumplir con las regulaciones de protección de datos.
 
 # 5. Diagrama de componentes del sistema.
 
-![Diagrama en blanco](https://github.com/user-attachments/assets/bdcb6f7b-a5e6-4400-8a7c-f0077b18af89)
+![Diagrama en blanco (3)](https://github.com/user-attachments/assets/099b4bfe-4ebe-480c-a585-0d4484c15223)
+Este diagrama esta muy enfocado en uno de los estilos arquitectonicos seleccionados, con este estilo arquitectónico separaremos la aplicación por capas (frontend o presentación, lógica de la aplicación o backend y acceso a datos o database), con lo que facilitaremos la escalabilidad, mantenimiento y gestión de esta. 
+Tambien se evidencia el enfoque en el modelo vista controlador y client server en este diagrama, los cuales son importantes ya que el primero se enfoca bastente en como se trabajará la interfaz de usuario a pesar de ser pagina web para que funcione para dispositivos moviles y computadores y el segundo es fundamental para las aplicaciones clientes (como nuestro software web), ya que estas se comunican con un servidor que trabaja con la lógica del proyecto y el acceso a la base de datos. .
+
 
 ***
 # 1. Equipo de trabajo.
