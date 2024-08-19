@@ -23,8 +23,9 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 
 ### 2.1.1 Estilos arquitectonicos usados:
 
-![image](https://github.com/user-attachments/assets/b0283f3d-3a67-4034-8c30-09acf13791d8)
-![image](https://github.com/user-attachments/assets/a315b2dd-a45e-4027-ac0e-e72dedee8aee)
+![image](https://github.com/user-attachments/assets/2ebf490c-faf4-4d24-a4c4-d6d791953374)
+![image](https://github.com/user-attachments/assets/762b6c11-cd27-4ed4-b7e9-9cdcfd0a6681)
+
 
 ### 2.1.2 Modelo C4:
 - Diagrama de contexto:
@@ -33,6 +34,8 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 
 
 - Diagrama de contenedores:
+
+![Diagrama en blanco (2)](https://github.com/user-attachments/assets/04fb34c4-c9ba-42a5-baaf-b8ca6d3e1279)
 
 
 - Diagrama de componentes:
