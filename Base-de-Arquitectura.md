@@ -28,6 +28,10 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 
 ### 2.1.2 Modelo C4:
 - Diagrama de contexto:
+
+![Diagrama en blanco (1)](https://github.com/user-attachments/assets/dceae31e-42d7-4b97-9532-ab9868bd4b06)
+
+
 - Diagrama de contenedores:
 - Diagrama de componentes:
 - Diagrama de código:
