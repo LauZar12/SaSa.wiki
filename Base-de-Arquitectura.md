@@ -107,7 +107,7 @@ La app debe cumplir con las regulaciones de protección de datos.
 
 | Persona  | Contacto | Rol | Skills |
 | ------------- | ------------- |------- | ----------- |
-| Laura Danniela Zárate Guerrero  | ldzarateg@eafit.edu.co  | Arquitecta/Tester | asdas |
+| Laura Danniela Zárate Guerrero  | ldzarateg@eafit.edu.co  | Arquitecta/Tester | Diseño de arquitectura de software, comunicación técnica, colaboración interdisciplinaria, toma de decisiones, conocimiento de lenguajes de programación, frontend y backend y Testing y QA. |
 | Valentina Morales Villada  | vmoralesv@eafit.edu.co  | Programadora/Tester | Frontend y Backend, despliegue en nube, organización y planeación.   |
 | Sebastian Salazar Osorio  | ssalazaro1@eafit.edu.co  | Scrum Master/UI-UX | asdasdasa |
 | Felipe Uribe Correa | furibec1@eafit.edu.co  | UI-UX/Diseñador de Producto |Wireframes y prototipos, Diseño de interacción, Comunicación, Investigación de Usuarios y mercado.|
