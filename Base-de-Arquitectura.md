@@ -33,9 +33,9 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 
 
 - Diagrama de contenedores:
-- Diagrama de componentes:
-- Diagrama de código:
 
+
+- Diagrama de componentes:
 
 # 3. Dimensión del sistema.
 
