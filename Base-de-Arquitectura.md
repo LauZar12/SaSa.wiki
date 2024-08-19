@@ -58,6 +58,46 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 - Escalabilidad: El sistema será diseñado para escalar de manera que pueda manejar hasta 2,000 peticiones diarias sin comprometer el rendimiento.
 
 # 4. Requisitos no funcionales.
+
+Requisitos No Funcionales
+
+Rendimiento:
+- La app debe cargar el mapa principal y mostrar establecimientos en menos de 2 segundos en redes móviles 4G o superiores.
+- Las operaciones de búsqueda y filtrado deben completarse en menos de 1 segundo.
+
+Escalabilidad:
+- La arquitectura de la aplicación debe soportar un aumento del 100% en la cantidad de usuarios activos sin pérdida significativa de rendimiento.
+- DynamoDB debe estar configurado para escalar automáticamente según la demanda.
+
+Disponibilidad:
+- La app debe tener una disponibilidad mínima del 99.9%, garantizando un tiempo de inactividad no superior a 8.76 horas al año.
+- Se deben implementar mecanismos de recuperación automática ante fallos en AWS.
+
+Seguridad:
+- Todos los datos sensibles, como credenciales de usuario y detalles de pago, deben ser cifrados usando SSL/TLS durante la transmisión.
+- El sistema de autenticación debe cumplir con las políticas de seguridad recomendadas por AWS Cognito, incluyendo la autenticación multifactor (MFA) opcional.
+
+Usabilidad:
+- La app debe ser intuitiva y fácil de usar, con un diseño responsivo que funcione correctamente en dispositivos móviles y tablets.
+- El tiempo de aprendizaje para que un nuevo usuario entienda cómo navegar la app debe ser menor a 10 minutos.
+
+Mantenimiento:
+- El código debe seguir las mejores prácticas de programación, con una estructura modular y bien documentada para facilitar futuras actualizaciones y mantenimientos.
+- Los logs y métricas deben ser accesibles a través de AWS CloudWatch para el monitoreo continuo y diagnóstico de problemas. (Opcional)
+
+Compatibilidad:
+- La app debe ser compatible con las versiones actuales y anteriores de los principales navegadores web (Chrome, Firefox, Safari, Edge).
+
+Interoperabilidad:
+- La app debe integrarse sin problemas con las API de Google Maps, OpenAI, y AWS Cognito, garantizando una comunicación eficaz entre servicios.
+
+Tiempo de Respuesta del Chatbot:
+- El soporte técnico del Chatbot tiene que estar disponible para resolver dudas todo el tiempo y debe responder de manera instantánea.
+
+Legalidad y Cumplimiento:
+La app debe cumplir con las regulaciones de protección de datos.
+
+
 # 5. Diagrama de componentes del sistema.
 
 ![Diagrama en blanco](https://github.com/user-attachments/assets/bdcb6f7b-a5e6-4400-8a7c-f0077b18af89)
