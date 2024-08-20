@@ -11,7 +11,7 @@
 ## Evidencias:
 
 ### Reunion #1: 
--> Fue presencial con el cliente.
+![Registro reunión P2 - #1](https://github.com/user-attachments/assets/fb21bc82-f4a9-4d76-b665-02c86b4bb795)
 
 
 ### Reunión #2:
