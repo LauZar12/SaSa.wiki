@@ -38,8 +38,6 @@ El software cubrirá las necesidades básicas de gestión de alimentos cercanos 
 ![Diagrama en blanco (2)](https://github.com/user-attachments/assets/04fb34c4-c9ba-42a5-baaf-b8ca6d3e1279)
 
 
-- Diagrama de componentes:
-
 # 3. Dimensión del sistema.
 
 ### Tiempos Esperados en el Sistema:
