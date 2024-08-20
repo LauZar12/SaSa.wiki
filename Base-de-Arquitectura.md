@@ -119,7 +119,7 @@ Tambien se evidencia el enfoque en el modelo vista controlador y client server e
 | ------------- | ------------- |------- | ----------- |
 | Laura Danniela Zárate Guerrero  | ldzarateg@eafit.edu.co  | Arquitecta/Tester | Diseño de arquitectura de software, comunicación técnica, colaboración interdisciplinaria, toma de decisiones, conocimiento de lenguajes de programación, frontend y backend y Testing y QA. |
 | Valentina Morales Villada  | vmoralesv@eafit.edu.co  | Programadora/Tester | Frontend y Backend, despliegue en nube, organización y planeación.   |
-| Sebastian Salazar Osorio  | ssalazaro1@eafit.edu.co  | Scrum Master/UI-UX | asdasdasa |
+| Sebastian Salazar Osorio  | ssalazaro1@eafit.edu.co  | Scrum Master/UI-UX | Diseño y prototipado de intefaces y experiencia de usuario, Backend, pensamiento y comunicación crítica y constructiva  |
 | Felipe Uribe Correa | furibec1@eafit.edu.co  | UI-UX/Diseñador de Producto |Wireframes y prototipos, Diseño de interacción, Comunicación, Investigación de Usuarios y mercado.|
 | Cristian Cárdenas Mogollón | cccardenam@eafit.edu.co  | Programador/Analista| Experiencia con JavaScript, código y diseño de interfaces de usuario, competencia en MongoDB y DynamoDB, incluyendo diseño de esquemas y optimización de consultas, capacidad para interpretar y traducir requisitos funcionales y no funcionales en soluciones técnicas y buen enfoque en la escalabilidad y eficiencia del código en proyectos. |
 
