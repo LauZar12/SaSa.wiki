@@ -1,7 +1,7 @@
 ## Tabla de trabajo:
 
 | # de ceremonia | Fecha | Medio de comunicación/Modalidad | Temas | Participantes |
-| ------ | ------------- | ------------- |------------| ----- | ------------- |
+| ------ | ------------- | ------------- |------------| ----- |
 | 1 | 09/08/2024 | Presencial | Revisión de tecnologías trabajadas por los integrantes del equipo de trabajo, definición del proyecto y sus partes principales por medio de un brainstorm, definición de las funcionalidades del sistema con el cliente, definición de lo esperado con el software con el cliente y defininción del tipo de base de datos. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Cristian Cárdenas. |
 | 2 | 11/08/2024 | Virtual: Teams. | División de la documentación entre los integrantes, definición de roles y trabajo por hacer de parte de cada uno. |  Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar, Cristian Cárdenas. |
 | 3 | 12/08/2024 | Virtual: Meet. | Reunión con el cliente para mostrar el flujo esperado de la aplicación, los avances hasta el momento en temas de documentación y para definir cosas por medio de preguntas. | Laura Danniela Zárate, Felipe Uribe, Valentina Morales, Sebastian Salazar. |
