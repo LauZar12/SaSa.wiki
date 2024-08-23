@@ -5,8 +5,9 @@ The goal of this file is to provide the detailed information of the project in t
 
 ## Folder Structure
 
-client -> frontend structure, user interface visualization.
-server -> backend structure, server management and database interaction.
+> client -> frontend structure, user interface visualization.
+
+> server -> backend structure, server management and database interaction.
 
 - **client** 
 	- src
