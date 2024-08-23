@@ -14,23 +14,22 @@ The goal of this file is to provide the detailed information of the project in t
 		- **assets** - images, static files
 		- **components** - button, navbar, card, etc.
 		- **constants** - links, descriptions
-		- **sections** - footer, hero section, copyright, landingpage, etc.
-		- **App.jsx** - archivo App que engloba los componentes que se usan, y rutas tambien
-		- **index.css** - estilos globales, se importa tailwind
-		- **main.jsx** - main file, que se conecta con el archivo principal index.html, importo App
-	 - index.html - archivo principal
-
+		- **sections** - footer, hero section, copyright, landing page, etc.
+		- **App.jsx** - main file of the App, globalizes components and routes.
+		- **index.css** - global styles, imports tailwind
+		- **main.jsx** - main file, connects with index.html, imports App
+	 - index.html - main file of the frontend
 
 - **server** 
-	- **models** - modelado de datos
-	- **controllers** -  controladores, intermediarios entre models y rutas
-	- **routes** - rutas que se van a renderizar en el front
-	- **server.js** - archivo principal del servidor, corre el servidor
-	- **.env** - variables de entorno
+	- **models** - data modeling
+	- **controllers** -  controllers, intermediaries between models and routes.
+	- **routes** - api routes that the frontend will consume.
+	- **server.js** - main server file, runs the server.
+	- **.env** - environment variables.
 
-> folders y archivos adicionales:
-> node_modules - librerias de node
-> package.json - json con la info general del proyecto, dependencias, scripts, etc.
+> folders and additional files:
+> node_modules - node libraries
+> package.json - json with the projects general information, dependencies, scripts, etc.
 
 
 ## Libraries
