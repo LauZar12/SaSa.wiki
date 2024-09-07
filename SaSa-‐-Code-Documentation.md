@@ -27,6 +27,9 @@ The goal of this file is to provide the detailed information of the project in t
 	- **server.js** - main server file, runs the server.
 	- **.env** - environment variables.
 
+- **database** 
+	- **dbconfig.js** - file for configuring dynamodb with dynamoose
+
 > folders and additional files:
 > node_modules - node libraries
 > package.json - json with the projects general information, dependencies, scripts, etc.
@@ -43,9 +46,8 @@ Made with Node.js and the server framework Express.
 - **express**: backend server framework, makes routing easy.
 - **nodemon**: resets the server, every time there is a change.
 - **dotenv**: environment variables management.
+- **dynamoose**: for handling queries with dynamodb
 
-> queda faltando para manejar las queries de dynamodb.
-> https://github.com/dynamodb-toolbox/dynamodb-toolbox
 
 
 ### Client
